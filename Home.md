@@ -10,6 +10,8 @@ For displaying the images via server, a publicly hosted page (images) has been p
 Public IP for the application on Amazon EC2 instance - 13.58.41.200:3000
 
  Please refer to the screenshots below : 
+![](https://github.com/architkhullar/Project5/blob/master/Screenshots/Screen%20Shot%202018-10-03%20at%205.40.38%20PM.png)
+![](https://github.com/architkhullar/Project5/blob/master/Screenshots/Screen%20Shot%202018-10-03%20at%205.40.47%20PM.png)
  
 
 DB Schema-  (How Data is stored on MongoDB Atlas)
