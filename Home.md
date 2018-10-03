@@ -12,7 +12,8 @@ Public IP for the application on Amazon EC2 instance - 13.58.41.200:3000
  Please refer to the screenshots below : 
 ![](https://github.com/architkhullar/Project5/blob/master/Screenshots/Screen%20Shot%202018-10-03%20at%205.40.38%20PM.png)
 ![](https://github.com/architkhullar/Project5/blob/master/Screenshots/Screen%20Shot%202018-10-03%20at%205.40.47%20PM.png)
- 
+ ![](https://github.com/architkhullar/Project5/blob/master/Screenshots/Screen%20Shot%202018-10-03%20at%205.43.14%20PM.png)
+![](https://github.com/architkhullar/Project5/blob/master/Screenshots/Screen%20Shot%202018-10-03%20at%205.45.50%20PM.png)
 
 DB Schema-  (How Data is stored on MongoDB Atlas)
 We have used MongoDB Atlas for importing the given ‘discounts.json’ file and have stored into a collection named “results”.
@@ -32,5 +33,8 @@ Mobile Application Design:
 •	We have used haspmap set for storing major and minor along with the region name, so we have a created a arraylist of maps containing the regions in a minimum distance to determine which beacons are likely closer, and which are probably further away from the device, so that it fixes fluctuating problem.
 
 
-Screenshots of the Mobile Application:   
+Screenshots of the Mobile Application:
+![](https://github.com/architkhullar/Project5/blob/master/Screenshots/WhatsApp%20Image%202018-10-03%20at%2017.42.52%20(1).jpeg)
+![](https://github.com/architkhullar/Project5/blob/master/Screenshots/WhatsApp%20Image%202018-10-03%20at%2017.42.52%20(2).jpeg)
+![](https://github.com/architkhullar/Project5/blob/master/Screenshots/WhatsApp%20Image%202018-10-03%20at%2017.42.52.jpeg)   
 
